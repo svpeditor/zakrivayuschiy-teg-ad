@@ -1,11 +1,11 @@
 /* Шрифт Inter вариативный: один файл покрывает все веса из диапазона.
-   В макете используются начертания 400 (текст) и 700 (заголовки). */
+   Веса из макета: 400 для текста и до 785 для заголовков. */
 @font-face {
   font-family: 'Inter';
   src:
     url('./Inter-Variable.woff2') format('woff2 supports variations'),
     url('./Inter-Variable.woff2') format('woff2-variations');
-  font-weight: 400 700;
+  font-weight: 400 785;
   font-style: normal;
   font-display: swap;
 }
