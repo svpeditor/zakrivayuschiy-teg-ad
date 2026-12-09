@@ -29,9 +29,9 @@
 
   /* шапка */
   --header-height: clamp(327px, calc(327px + (100vw - 375px) * 0.126), 368px);
-  --logo-size: clamp(49px, calc(49px + (100vw - 375px) * 0.0492), 65px);
+  --logo-size: clamp(30px, min(13.07vw, calc(49px + (100vw - 375px) * 0.0492)), 65px);
   --header-title-size: clamp(14px, calc(14px + (100vw - 375px) * 0.0277), 23px);
-  --header-padding: clamp(16px, calc(16px + (100vw - 375px) * 0.327), 122px);
+  --header-padding: clamp(4px, calc(16px + (100vw - 375px) * 0.327), 122px);
   --header-gap: 20px;
 
   /* карточки */
