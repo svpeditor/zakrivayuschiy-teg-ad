@@ -32,6 +32,15 @@
   --header-title-size: clamp(14px, calc(14px + (100vw - 375px) * 0.0277), 23px);
   --header-padding: clamp(16px, calc(16px + (100vw - 375px) * 0.327), 122px);
   --header-gap: 20px;
+
+  /* карточки */
+  --card-padding: 25px;
+  --text-size: 18px;
+  --text-line-height: 21px;
+  --paragraph-gap: 1.5em;
+  --label-right: clamp(11px, calc(11px + (100vw - 375px) * 0.043), 25px);
+  --label-top: 25px;
+  --label-stroke-color: #fff;
 }
 
 @media (width <= 375px) {

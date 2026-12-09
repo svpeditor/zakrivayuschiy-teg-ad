@@ -72,3 +72,99 @@
   gap: var(--cards-gap);
   inline-size: 100%;
 }
+
+.card {
+  inline-size: var(--block-width);
+  border: var(--border-width) solid var(--color-text);
+  background-color: var(--color-surface);
+}
+
+.card__title {
+  padding: 5px 10px;
+  font-size: var(--text-size);
+  font-variation-settings: 'wght' var(--font-weight-title);
+  line-height: var(--text-line-height);
+}
+
+.card__image-wrapper {
+  position: relative;
+  border-block: var(--border-width) solid var(--color-text);
+  line-height: 0;
+}
+
+.card__image {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.card__label {
+  position: absolute;
+  inset-block-start: var(--label-top);
+  inset-inline-end: var(--label-right);
+  font-family: var(--font-press-start);
+  font-size: 14px;
+  line-height: 1;
+  color: var(--color-text);
+  opacity: 0.5;
+  mix-blend-mode: hard-light;
+  text-shadow:
+    -1px -1px 0 var(--label-stroke-color),
+    1px -1px 0 var(--label-stroke-color),
+    -1px 1px 0 var(--label-stroke-color),
+    1px 1px 0 var(--label-stroke-color);
+}
+
+@supports (-webkit-text-stroke: 1px) or (text-stroke: 1px) {
+  .card__label {
+    -webkit-text-stroke: 1px var(--label-stroke-color);
+    text-stroke: 1px var(--label-stroke-color);
+    paint-order: stroke fill;
+    text-shadow: none;
+  }
+}
+
+.card__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--card-padding);
+  padding: var(--card-padding);
+}
+
+.card__text {
+  line-height: var(--text-line-height);
+}
+
+.card__text + .card__text {
+  margin-block-start: var(--paragraph-gap);
+}
+
+.card__buttons {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.card__icon-button {
+  position: relative;
+  flex: none;
+  inline-size: 39px;
+  block-size: var(--button-height);
+  margin-inline-start: -6px;
+  padding: 0;
+  border: var(--border-width) solid transparent;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.card__icon-button .like-icon {
+  position: absolute;
+  inset-block-start: 1px;
+  inset-inline-start: -2px;
+  display: block;
+  overflow: visible;
+}
