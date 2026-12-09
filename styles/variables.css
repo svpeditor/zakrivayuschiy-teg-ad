@@ -1,1 +1,22 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* шрифты */
+  --font-inter: 'Inter', Arial, Helvetica, sans-serif;
+  --font-press-start: 'Press Start 2P', 'Courier New', monospace;
+  --font-weight-text: 400;
+  --font-weight-title: 700;
+
+  /* цвета */
+  --color-text: #000;
+  --color-surface: #fff;
+  --color-grid: #d3d3d3;
+  --color-gradient-start: #e7e7e7;
+  --color-gradient-end: #1a1a1a;
+
+  /* фон страницы: сетка из полос 2px и градиент, темнеющий сверху вниз */
+  --page-background:
+    repeating-linear-gradient(90deg, var(--color-grid) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(180deg, var(--color-grid) 0 2px, transparent 2px 4px),
+    linear-gradient(180deg, var(--color-gradient-start) 0.01%, var(--color-gradient-end) 100%);
+}
