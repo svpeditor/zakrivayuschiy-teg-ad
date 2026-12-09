@@ -238,3 +238,18 @@
   padding: 0;
   text-transform: uppercase;
 }
+
+@media (width <= 375px) {
+  .save-button {
+    flex-direction: column;
+  }
+
+  .save-button .button__icon {
+    inline-size: 28px;
+    block-size: 28px;
+  }
+
+  .modal {
+    --modal-padding-inline: 40px;
+  }
+}
