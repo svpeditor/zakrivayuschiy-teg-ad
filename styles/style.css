@@ -25,3 +25,50 @@
   font-size: var(--text-size, 18px);
   font-variation-settings: 'wght' var(--font-weight-text);
 }
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--header-gap);
+  inline-size: var(--block-width);
+  block-size: var(--header-height);
+  margin-inline: auto;
+  padding-inline: var(--header-padding);
+  border: var(--border-width) solid var(--color-text);
+  background-color: var(--color-surface);
+  text-align: center;
+}
+
+.header__logo {
+  font-family: var(--font-press-start);
+  font-size: var(--logo-size);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.header__title {
+  font-family: var(--font-press-start);
+  font-size: var(--header-title-size);
+  font-weight: 400;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--cards-gap);
+  margin-block-start: var(--page-gap);
+}
+
+.cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--cards-gap);
+  inline-size: 100%;
+}
