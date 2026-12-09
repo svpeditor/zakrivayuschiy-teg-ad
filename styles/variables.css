@@ -56,6 +56,16 @@
   --modal-width: min(357px, calc(100vw - 34px));
   --modal-padding-inline: 30px;
   --veil-color: rgb(0 0 0 / 75%);
+
+  /* фильтры картинок */
+  --filter-hello: contrast(1.02);
+  --filter-empty: hue-rotate(-16deg) saturate(0.36) sepia(0.11) contrast(0.89) brightness(1.04);
+  --filter-fear: saturate(3.95);
+  --filter-perfect: hue-rotate(30deg) saturate(0.99) brightness(0.99);
+  --filter-team: invert(0.8);
+  --filter-focus: sepia(0.89);
+  --filter-calm: blur(19px) contrast(0.88);
+  --filter-growth: hue-rotate(84deg) saturate(1.8) contrast(0.42) brightness(0.97);
 }
 
 @media (width <= 375px) {

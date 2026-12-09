@@ -253,3 +253,35 @@
     --modal-padding-inline: 40px;
   }
 }
+
+.card__image_1 {
+  filter: var(--filter-hello);
+}
+
+.card__image_2 {
+  filter: var(--filter-empty);
+}
+
+.card__image_3 {
+  filter: var(--filter-fear);
+}
+
+.card__image_4 {
+  filter: var(--filter-perfect);
+}
+
+.card__image_5 {
+  filter: var(--filter-team);
+}
+
+.card__image_6 {
+  filter: var(--filter-focus);
+}
+
+.card__image_7 {
+  filter: var(--filter-calm);
+}
+
+.card__image_8 {
+  filter: var(--filter-growth);
+}
