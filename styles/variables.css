@@ -23,6 +23,7 @@
   /* размеры и отступы страницы */
   --block-width: clamp(320px, 100%, 700px);
   --page-gap: 100px;
+  --page-gap-bottom: clamp(100px, calc(100px + (100vw - 375px) * 0.00308), 103px);
   --cards-gap: 50px;
   --border-width: 2px;
 
@@ -41,6 +42,20 @@
   --label-right: clamp(11px, calc(11px + (100vw - 375px) * 0.043), 25px);
   --label-top: 25px;
   --label-stroke-color: #fff;
+
+  /* кнопки */
+  --accent-color: #000;
+  --button-height: 38px;
+  --like-button-width: 130px;
+  --button-text-size: 14px;
+  --button-text-color: #fff;
+  --button-blend-mode: difference;
+  --button-icon-size: 21px;
+
+  /* окно */
+  --modal-width: min(357px, calc(100vw - 34px));
+  --modal-padding-inline: 30px;
+  --veil-color: rgb(0 0 0 / 75%);
 }
 
 @media (width <= 375px) {
