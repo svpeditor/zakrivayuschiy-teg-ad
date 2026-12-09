@@ -66,6 +66,10 @@
   --filter-focus: sepia(0.89);
   --filter-calm: blur(19px) contrast(0.88);
   --filter-growth: hue-rotate(84deg) saturate(1.8) contrast(0.42) brightness(0.97);
+
+  /* сердечко */
+  --contour-color: #000;
+  --animation-fill-color: #f00;
 }
 
 @media (width <= 375px) {
